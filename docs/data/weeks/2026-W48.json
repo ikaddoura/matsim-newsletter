@@ -1,0 +1,340 @@
+{
+ "kind": "week",
+ "id": "2026-W48",
+ "org": "matsim-org",
+ "start": "2026-11-23T00:00:00.000Z",
+ "end": "2026-11-30T00:00:00.000Z",
+ "generatedAt": "2026-11-30T16:35:13.014Z",
+ "summaryBy": null,
+ "summary": null,
+ "data": {
+  "newRepos": [],
+  "releases": [
+   {
+    "repo": "pt2matsim",
+    "name": "v26.12.1",
+    "tag": "v26.12.1",
+    "url": "https://github.com/matsim-org/pt2matsim/releases/tag/v26.12.1",
+    "prerelease": false,
+    "published": "2026-11-23T11:23:22Z"
+   },
+   {
+    "repo": "pt2matsim",
+    "name": "v26.12",
+    "tag": "v26.12",
+    "url": "https://github.com/matsim-org/pt2matsim/releases/tag/v26.12",
+    "prerelease": false,
+    "published": "2026-11-23T07:37:40Z"
+   }
+  ],
+  "mergedPRs": [
+   {
+    "repo": "matsim-libs",
+    "number": 5320,
+    "title": "chore(freight): replace System.out.println logging and smaller refactorings",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5320",
+    "author": "kt86",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5318,
+    "title": "test(drt): prebooking at the departure time behaves like an immediate request",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5318",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5315,
+    "title": "perf(drt-extensions): bounded facility search and less frequent shift break updates",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5315",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5314,
+    "title": "fix(build): pin emf versions to avoid flaky range resolution",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5314",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5312,
+    "title": "perf(common): look up H3 zones of nodes and links without creating ids",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5312",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5311,
+    "title": "chore(ci): prime the Maven cache on main at the start of each month",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5311",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5308,
+    "title": "fix(common): pad stored reservations by the buffer time",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5308",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "pt2matsim",
+    "number": 472,
+    "title": "Update version to 26.12.2-SNAPSHOT",
+    "url": "https://github.com/matsim-org/pt2matsim/pull/472",
+    "author": "ikaddoura",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5307,
+    "title": "feat(controller): createAdhocInjector with overriding modules",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5307",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "pt2matsim",
+    "number": 471,
+    "title": "Update version from 26.12.1-SNAPSHOT to 26.12.1",
+    "url": "https://github.com/matsim-org/pt2matsim/pull/471",
+    "author": "ikaddoura",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "pt2matsim",
+    "number": 470,
+    "title": "Opt-in removal of terminal stop reversals for platform modes",
+    "url": "https://github.com/matsim-org/pt2matsim/pull/470",
+    "author": "ikaddoura",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "pt2matsim",
+    "number": 469,
+    "title": "Update version to 26.12.1-SNAPSHOT",
+    "url": "https://github.com/matsim-org/pt2matsim/pull/469",
+    "author": "ikaddoura",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "pt2matsim",
+    "number": 468,
+    "title": "Update version from 26.11.1-SNAPSHOT to 26.12",
+    "url": "https://github.com/matsim-org/pt2matsim/pull/468",
+    "author": "ikaddoura",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5303,
+    "title": "ci: use pull_request for PR title checks",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5303",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5297,
+    "title": "fix(freight): Maintenance in logistics package.",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5297",
+    "author": "kainagel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5296,
+    "title": "chore(ci): prime Maven cache, reuse to avoid maven Central throttling",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5296",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5278,
+    "title": "perf(railsim): stop the tail link search at the nearest occurrence",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5278",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5276,
+    "title": "fix(railsim): do not stop at the end of the reserved window",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5276",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5268,
+    "title": "fix(drt): use a prebooked request submitted in the departure time step",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5268",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5264,
+    "title": "feat(drt): choose among stop candidates for prebooked requests",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5264",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5245,
+    "title": "feat(analysis): add impact analysis and default SimWrapper dashboard",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5245",
+    "author": "mkreuschner",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "openedPRs": [
+   {
+    "repo": "matsim-libs",
+    "number": 5319,
+    "title": "feat(drt): report stop candidates in the DrtRequest submitted event",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5319",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5316,
+    "title": "docs: add prerequisites and project structure to README",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5316",
+    "author": "Hardik0810",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5313,
+    "title": "build(deps): bump the github-actions group across 1 directory with 2 updates",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5313",
+    "author": "dependabot[bot]",
+    "bot": true,
+    "labels": [
+     "dependencies",
+     "github_actions"
+    ]
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5310,
+    "title": "fix(qsim): refill and scale the inflow capacity of kinematicWaves (#5239)",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5310",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5309,
+    "title": "fix(core): measure the maximum duration of an activity from its start after resetCaches",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5309",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5306,
+    "title": "feat(raptor): route on timetable versions with times per departure and stop",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5306",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-schemas",
+    "number": 5,
+    "title": "WIP: Add the timetable service for routing on timetable versions",
+    "url": "https://github.com/matsim-org/matsim-schemas/pull/5",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "openedIssues": [
+   {
+    "repo": "pt2matsim",
+    "number": 473,
+    "title": "PublicTransitMapper results depend on identity hash codes (not reproducible across JVM/logging changes)",
+    "url": "https://github.com/matsim-org/pt2matsim/issues/473",
+    "author": "YassineAbdelouadoud",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "closedIssuesCount": 2,
+  "activeRepos": [
+   {
+    "repo": "matsim-libs",
+    "url": "https://github.com/matsim-org/matsim-libs",
+    "description": "Multi-Agent Transport Simulation",
+    "commits": 16,
+    "humanCommits": 16,
+    "authors": [
+     "paulheinr",
+     "kt86",
+     "mkreuschner",
+     "nkuehnel",
+     "NicDul",
+     "mfrawley-moia",
+     "kainagel"
+    ]
+   },
+   {
+    "repo": "pt2matsim",
+    "url": "https://github.com/matsim-org/pt2matsim",
+    "description": "Package to create a multi-modal MATSim network and schedule from public transit data (GTFS or HAFAS) and an OSM map of the area.",
+    "commits": 5,
+    "humanCommits": 5,
+    "authors": [
+     "ikaddoura"
+    ]
+   }
+  ],
+  "contributors": [
+   "ikaddoura",
+   "kainagel",
+   "kt86",
+   "mfrawley-moia",
+   "mkreuschner",
+   "NicDul",
+   "nkuehnel",
+   "paulheinr"
+  ]
+ }
+}
