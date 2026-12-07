@@ -1,0 +1,201 @@
+{
+ "kind": "week",
+ "id": "2026-W49",
+ "org": "matsim-org",
+ "start": "2026-11-30T00:00:00.000Z",
+ "end": "2026-12-07T00:00:00.000Z",
+ "generatedAt": "2026-12-07T16:40:42.663Z",
+ "summaryBy": null,
+ "summary": null,
+ "data": {
+  "newRepos": [],
+  "releases": [
+   {
+    "repo": "matsim-schemas",
+    "name": "v0.4.0",
+    "tag": "v0.4.0",
+    "url": "https://github.com/matsim-org/matsim-schemas/releases/tag/v0.4.0",
+    "prerelease": false,
+    "published": "2026-12-01T22:12:59Z"
+   }
+  ],
+  "mergedPRs": [
+   {
+    "repo": "matsim-episim-libs",
+    "number": 130,
+    "title": "Js/age dev data",
+    "url": "https://github.com/matsim-org/matsim-episim-libs/pull/130",
+    "author": "jarosmirk",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5324,
+    "title": "feat(drt): slot round robin and variant refinement for repeated selective insertion",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5324",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5323,
+    "title": "fix(drt)!: wait time counts from the earliest departure; report the wait at the stop separately",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5323",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5322,
+    "title": "fix(drt-extensions): do not move a shift break that holds requests",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5322",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5319,
+    "title": "feat(drt): report stop candidates in the DrtRequest submitted event",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5319",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-schemas",
+    "number": 5,
+    "title": "Add the PT timetable service and snapshot versions for routing requests",
+    "url": "https://github.com/matsim-org/matsim-schemas/pull/5",
+    "author": "paulheinr",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5277,
+    "title": "fix(railsim): emit vehicle and person leave events at the end of a leg",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5277",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5275,
+    "title": "fix(railsim): time the link change of a decelerating train by kinematics",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5275",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5274,
+    "title": "fix(railsim): clamp the approved distance of a train to zero",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5274",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5272,
+    "title": "fix(railsim): release arrival reservations at a reversal and never reverse onto unheld track",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5272",
+    "author": "NicDul",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5267,
+    "title": "fix(withinday): count trips in progress in WithinDayTravelTime",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5267",
+    "author": "mfrawley-moia",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "openedPRs": [
+   {
+    "repo": "matsim-libs",
+    "number": 5325,
+    "title": "build[Accessibility]: accessibilityBerlinAutofrei accessibility contrib changes",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5325",
+    "author": "Brendan-Lawton",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5321,
+    "title": "build(deps): bump the bag-of-cats group across 1 directory with 41 updates",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5321",
+    "author": "dependabot[bot]",
+    "bot": true,
+    "labels": [
+     "dependencies",
+     "java"
+    ]
+   }
+  ],
+  "openedIssues": [],
+  "closedIssuesCount": 6,
+  "activeRepos": [
+   {
+    "repo": "matsim-libs",
+    "url": "https://github.com/matsim-org/matsim-libs",
+    "description": "Multi-Agent Transport Simulation",
+    "commits": 9,
+    "humanCommits": 9,
+    "authors": [
+     "mfrawley-moia",
+     "nkuehnel",
+     "NicDul"
+    ]
+   },
+   {
+    "repo": "matsim-episim-libs",
+    "url": "https://github.com/matsim-org/matsim-episim-libs",
+    "description": "Epidemic simulation for MATSim",
+    "commits": 2,
+    "humanCommits": 2,
+    "authors": [
+     "jarosmirk"
+    ]
+   },
+   {
+    "repo": "matsim-schemas",
+    "url": "https://github.com/matsim-org/matsim-schemas",
+    "description": "",
+    "commits": 2,
+    "humanCommits": 2,
+    "authors": [
+     "paulheinr"
+    ]
+   },
+   {
+    "repo": "website-11ty",
+    "url": "https://github.com/matsim-org/website-11ty",
+    "description": "MATSim Website, redesign of 2024, based on 11ty",
+    "commits": 1,
+    "humanCommits": 1,
+    "authors": [
+     "langkoos"
+    ]
+   }
+  ],
+  "contributors": [
+   "jarosmirk",
+   "langkoos",
+   "mfrawley-moia",
+   "NicDul",
+   "nkuehnel",
+   "paulheinr"
+  ]
+ }
+}
