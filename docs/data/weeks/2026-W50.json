@@ -1,0 +1,179 @@
+{
+ "kind": "week",
+ "id": "2026-W50",
+ "org": "matsim-org",
+ "start": "2026-12-07T00:00:00.000Z",
+ "end": "2026-12-14T00:00:00.000Z",
+ "generatedAt": "2026-12-14T21:58:57.120Z",
+ "summaryBy": null,
+ "summary": null,
+ "data": {
+  "newRepos": [],
+  "releases": [],
+  "mergedPRs": [
+   {
+    "repo": "matsim-libs",
+    "number": 5341,
+    "title": "feat(ev): add daily smart charging and energy forecasts",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5341",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5340,
+    "title": "feat(ev): add myopic smart charging and scheduled power policies",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5340",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5339,
+    "title": "feat(ev): integrate charging tariffs and billing",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5339",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5338,
+    "title": "feat(atap): stability and performance improvements",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5338",
+    "author": "mrieser",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5337,
+    "title": "refactor(ev): add charging session contexts and provider hooks",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5337",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5336,
+    "title": "feat(ev): support variable and bidirectional charging power",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5336",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5335,
+    "title": "feat(ev): add time sequence utility",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5335",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5334,
+    "title": "feat(core): support repeated configurable parameter sets",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5334",
+    "author": "sebhoerl",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5331,
+    "title": "feat(core): add onDemand and latestDepartureOffset to transit route stop",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5331",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5328,
+    "title": "fix(dsim): score stuck agents as the QSim does, deliver the last time step's messages",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5328",
+    "author": "michaz",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5327,
+    "title": "docs: add a longer comment re capacity easing",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5327",
+    "author": "kainagel",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "openedPRs": [
+   {
+    "repo": "matsim-libs",
+    "number": 5332,
+    "title": "ci: deploy DTDs on push to main",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5332",
+    "author": "nkuehnel",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5330,
+    "title": "refactor(freight): Cleanup carriers",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5330",
+    "author": "rewertvsp",
+    "bot": false,
+    "labels": []
+   },
+   {
+    "repo": "matsim-libs",
+    "number": 5329,
+    "title": "fix(QSim): stop QNodeImpl loops when no in-link is left",
+    "url": "https://github.com/matsim-org/matsim-libs/pull/5329",
+    "author": "MikeEgorshev",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "openedIssues": [
+   {
+    "repo": "matsim-libs",
+    "number": 5326,
+    "title": "QNodeImpl: the 1E-10 threshold from #1336 still allows an endless loop when the in-link capacity sum is large",
+    "url": "https://github.com/matsim-org/matsim-libs/issues/5326",
+    "author": "MikeEgorshev",
+    "bot": false,
+    "labels": []
+   }
+  ],
+  "closedIssuesCount": 0,
+  "activeRepos": [
+   {
+    "repo": "matsim-libs",
+    "url": "https://github.com/matsim-org/matsim-libs",
+    "description": "Multi-Agent Transport Simulation",
+    "commits": 11,
+    "humanCommits": 11,
+    "authors": [
+     "sebhoerl",
+     "mrieser",
+     "nkuehnel",
+     "michaz",
+     "kainagel"
+    ]
+   }
+  ],
+  "contributors": [
+   "kainagel",
+   "michaz",
+   "mrieser",
+   "nkuehnel",
+   "sebhoerl"
+  ]
+ }
+}
